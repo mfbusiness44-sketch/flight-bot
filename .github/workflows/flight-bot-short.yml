@@ -1,10 +1,9 @@
 name: Flight bot - short trips
 
-# Times are UTC. Together these two lines mean "every 90 minutes".
+# Times are UTC. Every 2 hours, 1 hour after the main bot (even hours Pacific time).
 on:
   schedule:
-    - cron: "45 0-21/3 * * *"
-    - cron: "15 2-23/3 * * *"
+    - cron: "7 1-23/2 * * *"
   workflow_dispatch:             # adds a "Run workflow" button for testing
 
 permissions:
